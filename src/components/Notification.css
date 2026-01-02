@@ -1,0 +1,30 @@
+.notification {
+  position: fixed;
+  top: 100px;
+  right: 20px;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  z-index: 1001;
+  transform: translateX(400px);
+  transition: transform 0.3s ease;
+}
+
+.notification.show {
+  transform: translateX(0);
+}
+
+.notification.success {
+  background: linear-gradient(45deg, #00ff88, #00cc66);
+  color: white;
+}
+
+.notification.error {
+  background: linear-gradient(45deg, #ff4444, #cc0000);
+  color: white;
+}
+
+.notification.warning {
+  background: linear-gradient(45deg, #ffd700, #ffaa00);
+  color: black;
+}

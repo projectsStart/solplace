@@ -1,0 +1,114 @@
+.header {
+  background: rgba(15, 10, 30, 0.9);
+  padding: 16px 22px;
+  border-bottom: 2px solid #9c6bff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 44px;
+  height: 44px;
+}
+
+.logo-text h1 {
+  font-size: 22px;
+  color: #eae5ff;
+  letter-spacing: 0.5px;
+}
+
+.logo-sub {
+  font-size: 12px;
+  color: #b9a8ff;
+  letter-spacing: 0.4px;
+}
+
+.location-tag {
+  color: #d3c6ff;
+  font-size: 12px;
+  margin-left: 12px;
+  opacity: 0.85;
+  padding: 4px 10px;
+  border: 1px solid rgba(156, 107, 255, 0.45);
+  border-radius: 12px;
+}
+
+.wallet-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.connect-btn {
+  background: linear-gradient(135deg, #9c6bff, #5cf4ff);
+  border: none;
+  color: #0a0417;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+  text-transform: uppercase;
+}
+
+.connect-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(156, 107, 255, 0.6);
+}
+
+.connect-btn:disabled {
+  background: #4b4766;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.wallet-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.address {
+  font-size: 12px;
+  color: #d6d6ff;
+}
+
+.daily-limit {
+  font-size: 11px;
+  color: #9c6bff;
+}
+
+.twitter-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 18px;
+  border: 1px solid #9c6bff;
+  color: #eae5ff;
+  font-weight: 700;
+  font-size: 12px;
+  text-decoration: none;
+  background: rgba(20, 12, 40, 0.9);
+  box-shadow: 0 0 10px rgba(156, 107, 255, 0.35);
+  transition: all 0.2s ease;
+}
+
+.twitter-link:hover {
+  background: rgba(156, 107, 255, 0.18);
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(156, 107, 255, 0.55);
+}
